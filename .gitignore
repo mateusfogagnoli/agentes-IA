@@ -1,0 +1,53 @@
+# Ambiente virtual
+venv/
+env/
+ENV/
+.venv
+
+# Dependências
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+mcp-database/toolbox.exe
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Variáveis de ambiente e credenciais
+.env
+.env.local
+.env.*.local
+
+# Configuração local do ADK
+.adk/
+
+# Credenciais e arquivos sensíveis
+agent01/.env
+mcp-database/tools.yaml
+
+# Testes e temporários
+test_toolbox.py
+*.tmp
+*.temp

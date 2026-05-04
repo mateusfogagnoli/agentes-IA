@@ -1,0 +1,26 @@
+sources:
+  postgres-local:
+    kind: postgres
+    host: localhost
+    port: 5432
+    user: postgres
+    password: sua_senha_aqui
+    database: agent_estoque
+
+tools:
+  search-all-products-inventory:
+    kind: postgres-sql
+    source: postgres-local
+    description: Search for products in the inventory name.
+    parameters:
+      - name: search_term
+        type: string
+        description: The term to search for in product names.
+    statement: |
+      SELECT nome, categoria, preco, status_ativo, total_stock
+      FROM produto
+      WHERE nome ILIKE '%' || ($1) || '%';
+
+toolsets:
+  mcp-database:
+    - search-all-products-inventory
